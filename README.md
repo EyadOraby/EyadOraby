@@ -2,7 +2,7 @@
 
 Flutter software engineer at Apes Solutions, Cairo. I take mobile apps from Figma to the App Store and Google Play: architecture, API integration, payments, push notifications and the store release at the end. Before Flutter I built Power BI and SAP dashboards, so data-heavy screens feel like home.
 
-**Portfolio:** [portfolio-alpha-sepia-82.vercel.app](https://portfolio-alpha-sepia-82.vercel.app) · **CV:** [PDF](https://portfolio-alpha-sepia-82.vercel.app/Eyad_Oraby_CV.pdf) · **LinkedIn:** [eyad-oraby](https://www.linkedin.com/in/eyad-oraby-30631b247/) · Giza, Egypt
+**Portfolio:** [portfolio-alpha-sepia-82.vercel.app](https://portfolio-alpha-sepia-82.vercel.app) · **CV:** [English](https://portfolio-alpha-sepia-82.vercel.app/Eyad_Oraby_CV.pdf), [Arabic](https://portfolio-alpha-sepia-82.vercel.app/Eyad_Oraby_CV_ar.pdf) · **LinkedIn:** [eyad-oraby](https://www.linkedin.com/in/eyad-oraby-30631b247/) · Giza, Egypt
 
 ### Shipped at work
 
@@ -29,10 +29,9 @@ Every repo has CI, tests and a live demo, and work lands through small pull requ
 
 ### Right now
 
+- Building **Dojo Desk**, a white-label SaaS for sports academies: members and families, timetable and attendance, belts, payments and receipts, in English and Arabic. Next.js, Supabase and Postgres with row-level security on every table and four test layers in CI. Private for now; a public demo is next.
 - Built **Collector**, a coin and banknote scanner for my own collection, with identification by Claude
 - Started **Explorations**: small Flutter experiments on animation, right-to-left layouts and accessibility
-- Tabkha and SANAD now load their admin and staff areas only when opened, so the web demos start lighter
-- Recently shipped: new brands for Tabkha and SANAD, and Mini Shop became **The Maker's Market**
 - Reading about DevOps, networking and cybersecurity on the side
 
-**Stack:** Flutter · Dart · BLoC · Firebase · REST · TypeScript · React · Next.js · Prisma · Postgres · GitHub Actions
+**Stack:** Flutter · Dart · BLoC · Firebase · REST · TypeScript · React · Next.js · Supabase · Prisma · Postgres · GitHub Actions
