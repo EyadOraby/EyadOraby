@@ -29,7 +29,6 @@ Every repo has CI, tests and a live demo, and work lands through small pull requ
 
 ### Right now
 
-- Building **Dojo Desk**, a white-label SaaS for sports academies: members and families, timetable and attendance, belts, payments and receipts, in English and Arabic. Next.js, Supabase and Postgres with row-level security on every table and four test layers in CI. Private for now; a public demo is next.
 - Built **Collector**, a coin and banknote scanner for my own collection, with identification by Claude
 - Started **Explorations**: small Flutter experiments on animation, right-to-left layouts and accessibility
 - Reading about DevOps, networking and cybersecurity on the side
